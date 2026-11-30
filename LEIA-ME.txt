@@ -11,6 +11,7 @@ Esta versão inclui:
 - WhatsApp: (21) 96422-4805
 - Instagram: @adestramentocris
 - Fotos e vídeos reais enviados pela cliente (galeria completa com ampliação)
+- Vídeos da creche com música de domínio público (CC0), sem o som original
 - Visual próprio derivado do logo, sem animações decorativas
 - SEO básico, menu mobile e botão flutuante de WhatsApp
 
@@ -20,6 +21,7 @@ Arquivos:
 - GUIA-PROJETO.md
 - LEIA-ME-ATUALIZACAO-CRECHE.md (fotos, vídeos, Creche Pet e ficha do pet)
 - LEIA-ME-REDESENHO.md (redesenho visual e de textos)
+- LEIA-ME-MUSICA.md (música dos vídeos: origem e licença)
 - LEIA-ME-DOMINIO.md (domínio treinamentopetcrisalves.com.br: Vercel e Registro.br)
 
 ENDEREÇO OFICIAL:

@@ -25,7 +25,7 @@ Arquivos:
 - LEIA-ME-DOMINIO.md (domínio treinamentopetcrisalves.com.br: Vercel e Registro.br)
 
 ENDEREÇO OFICIAL:
-https://treinamentopetcrisalves.com.br
+https://www.treinamentopetcrisalves.com.br
 
 PUBLICAÇÃO:
 Envie index.html e a pasta assets para a mesma pasta na hospedagem.

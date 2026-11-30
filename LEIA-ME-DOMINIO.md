@@ -1,7 +1,8 @@
 # Domínio próprio: treinamentopetcrisalves.com.br
 
-Endereço oficial do site: **https://treinamentopetcrisalves.com.br**
-(o endereço com `www` redireciona para ele).
+Endereço oficial do site: **https://www.treinamentopetcrisalves.com.br**
+(na Vercel, o endereço sem `www` redireciona para o com `www`; o código usa o com `www` em todos
+os lugares para o Google receber um sinal só).
 
 ## O que já está no código
 
@@ -19,7 +20,9 @@ Endereço oficial do site: **https://treinamentopetcrisalves.com.br**
 2. Vá em **Settings → Domains** e clique em **Add Domain**.
 3. Digite `treinamentopetcrisalves.com.br` e confirme.
 4. Quando a Vercel sugerir adicionar também o `www.treinamentopetcrisalves.com.br`, aceite a opção
-   **recomendada**, que redireciona o `www` para o endereço sem `www`.
+   recomendada. **Configuração atual:** o endereço sem `www` redireciona para o com `www`.
+   Se um dia isso for invertido na Vercel, troque também os endereços no `index.html`, no
+   `robots.txt` e no `sitemap.xml`.
 5. A Vercel vai mostrar os dois domínios com o aviso **Invalid Configuration** e os registros de DNS
    a criar. **Anote exatamente os valores mostrados.** Normalmente são:
 
@@ -50,7 +53,19 @@ são criados lá:
   segurança (o cadeado do `https`) sozinha.
 - O endereço antigo `.vercel.app` continua funcionando.
 
-## Depois de no ar (opcional)
+## Aparecer no Google
 
-Cadastrar o site no Google Search Console (https://search.google.com/search-console) e enviar
-`https://treinamentopetcrisalves.com.br/sitemap.xml` ajuda o Google a encontrar o site mais rápido.
+O `robots.txt` só **libera** o Google para ler o site; ele não faz o site aparecer. Para isso:
+
+1. **Google Search Console** (https://search.google.com/search-console):
+   - Adicione a propriedade “Prefixo do URL” com `https://www.treinamentopetcrisalves.com.br/`.
+   - Verifique pela opção **Tag HTML**: o código `<meta name="google-site-verification" ...>`
+     vai no `<head>` do `index.html`. Também dá para verificar por registro TXT no Registro.br.
+   - Em **Sitemaps**, envie `https://www.treinamentopetcrisalves.com.br/sitemap.xml`.
+   - Em **Inspeção de URL**, cole o endereço do site e clique em **Solicitar indexação**.
+2. **Perfil da Empresa no Google** (https://business.google.com): é o que faz a empresa aparecer no
+   Google Maps e nas buscas locais (“adestrador perto de mim”, “creche para cachorro no RJ”). Dá
+   para cadastrar como empresa que atende na região, sem mostrar endereço. Coloque o site, o
+   WhatsApp, os horários (Creche 08h às 17h; Hotel 24 horas), fotos e peça avaliações aos clientes.
+3. **Link do site** na bio do Instagram (@adestramentocris) e no perfil do WhatsApp Business.
+4. **Conferir:** depois de alguns dias, pesquise `site:www.treinamentopetcrisalves.com.br` no Google.

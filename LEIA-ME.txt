@@ -22,6 +22,10 @@ Arquivos:
 - LEIA-ME-ATUALIZACAO-CRECHE.md (fotos, vídeos, Creche Pet e ficha do pet)
 - LEIA-ME-REDESENHO.md (redesenho visual e de textos)
 - LEIA-ME-MUSICA.md (música dos vídeos: origem e licença)
+- LEIA-ME-DOMINIO.md (domínio treinamentopetcrisalves.com.br: Vercel e Registro.br)
+
+ENDEREÇO OFICIAL:
+https://treinamentopetcrisalves.com.br
 
 PUBLICAÇÃO:
 Envie index.html e a pasta assets para a mesma pasta na hospedagem.

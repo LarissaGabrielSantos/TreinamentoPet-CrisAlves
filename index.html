@@ -386,7 +386,13 @@
     .footer-links.two-cols{grid-template-columns:repeat(2,minmax(0,max-content));column-gap:32px}
     .footer-links a{text-decoration:none;color:#eef3ef}
     .footer-links a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
-    .footer-bottom{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:.86rem;color:#a9bcb1}
+    .footer-bottom{
+      display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;
+      margin-top:44px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:.86rem;color:#a9bcb1
+    }
+    .site-credit{color:#a9bcb1;text-decoration:none}
+    .site-credit strong{font-weight:650;color:#e3ece6}
+    .site-credit:hover strong,.site-credit:focus-visible strong{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
 
     /* WhatsApp flutuante */
     .wa-float{
@@ -470,6 +476,7 @@
       .contact-list div{grid-template-columns:92px minmax(0,1fr)}
       .faq-list details{padding:0 18px}
       .footer-grid{grid-template-columns:minmax(0,1fr)}
+      .site-footer{padding-bottom:92px}
       .gallery-masonry{--row-h:calc((100vw - 2 * var(--gutter)) * .6);gap:10px}
       .gallery-item img{border-radius:12px}
       .gallery-item figcaption{font-size:.8rem}
@@ -1261,6 +1268,7 @@
     </div>
     <div class="wrap footer-bottom">
       <small>© <span id="year"></span> Treinamento Pet Cris Alves. Todos os direitos reservados.</small>
+      <a class="site-credit" href="https://wa.me/5521996641259?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Treinamento%20Pet%20Cris%20Alves%20e%20gostaria%20de%20desenvolver%20um%20site%20para%20minha%20empresa." target="_blank" rel="noopener">Site criado por <strong>Bourbaki Soluções Digitais</strong></a>
     </div>
   </footer>
 

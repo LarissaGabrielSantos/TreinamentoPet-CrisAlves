@@ -17,12 +17,14 @@ Esta versão inclui:
 
 Arquivos:
 - index.html
+- parcerias/index.html (página Parcerias)
 - assets/
 - GUIA-PROJETO.md
 - LEIA-ME-ATUALIZACAO-CRECHE.md (fotos, vídeos, Creche Pet e ficha do pet)
 - LEIA-ME-REDESENHO.md (redesenho visual e de textos)
 - LEIA-ME-MUSICA.md (música dos vídeos: origem e licença)
 - LEIA-ME-DOMINIO.md (domínio treinamentopetcrisalves.com.br: Vercel e Registro.br)
+- LEIA-ME-PARCERIAS.md (página Parcerias: Marques & Família)
 
 ENDEREÇO OFICIAL:
 https://www.treinamentopetcrisalves.com.br
